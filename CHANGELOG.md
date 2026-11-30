@@ -6,6 +6,8 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-29
+
 ### Added
 
 - Initial repository structure and documentation.
