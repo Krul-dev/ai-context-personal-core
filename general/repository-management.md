@@ -44,8 +44,14 @@ This document establishes general principles for the organization, documentation
 - Select commit types according to the purpose and nature of the changes.
 - Include a scope when it helps identify the component or functional area affected by the changes.
 - Write concise and descriptive commit summaries that communicate the purpose of the changes.
-- Include a commit body when additional information is necessary to explain the motivation, nature or implications of the changes.
-- Use the breaking change notation established by the specification when applicable.
+- Include a descriptive commit body by default, omitting it only when the commit header sufficiently describes a straightforward change.
+- Use the commit body to explain the motivation, nature and relevant implications of the changes.
+- Describe the principal modifications introduced by the commit, including relevant implementation decisions and their justification.
+- Use bullet points when describing multiple related modifications.
+- Distinguish meaningful descriptions of changes from mechanical enumerations of modified files or lines of code.
+- Ensure that the commit message provides sufficient information to understand the purpose and scope of the changes without requiring immediate inspection of the corresponding diff.
+- Separate the commit header, body and footers with blank lines, following the Conventional Commits specification.
+- Avoid unnecessary repetition between the commit header and body.- Use the breaking change notation established by the specification when applicable.
 - Maintain consistency in the interpretation and use of commit types throughout the repository.
 
 ## Change records
@@ -85,6 +91,105 @@ Omit the proposed CHANGELOG entry and approval status when no CHANGELOG modifica
 When proposing multiple commits, present each commit separately using the same structure.
 
 Do not interpret approval of a proposed commit message as approval of the corresponding CHANGELOG modification.
+
+### Reference examples
+
+The following examples illustrate the expected presentation of commit proposals under different circumstances. Adapt their contents to the actual modifications while preserving the established presentation structure.
+
+#### Example 1 — Commit without a CHANGELOG entry
+
+**Proposed commit message**
+
+```text
+refactor: simplify internal validation functions
+
+Consolidate duplicated validation logic to improve
+readability and maintainability.
+
+- Extract common validation operations into reusable
+  helper functions.
+- Simplify conditional expressions.
+- Preserve existing validation behavior and public
+  interfaces.
+```
+
+**CHANGELOG recommendation:** No entry.
+
+**Justification:** The modifications improve internal code organization without affecting public behavior or introducing significant maintenance implications.
+
+#### Example 2 — Commit with a recommended CHANGELOG entry
+
+**Proposed commit message**
+
+```text
+feat: support multilingual publication metadata
+
+Enable the management of publication metadata in
+multiple languages within a single repository.
+
+- Introduce language-specific titles, abstracts and
+  keywords.
+- Establish a shared structure for language-independent
+  publication metadata.
+- Update document generation procedures to select
+  metadata according to the publication language.
+- Document the multilingual metadata conventions.
+```
+
+**CHANGELOG recommendation:** Include under `Added`.
+
+**Justification:** The changes introduce a new capability that supports the production and maintenance of multilingual publications.
+
+**Proposed CHANGELOG entry**
+
+```markdown
+### Added
+
+- Support for multilingual publication metadata,
+  including language-specific titles, abstracts
+  and keywords.
+```
+
+*Awaiting approval before modifying CHANGELOG.md.*
+
+#### Example 3 — Commit introducing a breaking change
+
+**Proposed commit message**
+
+```text
+feat(context)!: restructure context initialization
+
+Separate human-facing repository documentation from
+AI-facing context initialization instructions.
+
+- Establish AGENTS.md as the authoritative entry
+  point for AI assistants.
+- Move initialization directives out of README.md.
+- Update references to required context documents.
+- Document the revised initialization procedure.
+
+BREAKING CHANGE: Existing initialization procedures
+that rely on README.md must be updated to consult
+AGENTS.md instead.
+```
+
+**CHANGELOG recommendation:** Required under `Changed`.
+
+**Justification:** The revised initialization procedure is incompatible with existing workflows that use `README.md` as their entry point.
+
+**Proposed CHANGELOG entry**
+
+```markdown
+### Changed
+
+- **Breaking change:** Established `AGENTS.md` as
+  the authoritative entry point for AI context
+  initialization. Existing initialization procedures
+  must be updated to consult this file instead of
+  `README.md`.
+```
+
+*Awaiting approval before modifying CHANGELOG.md.*
 
 ## Reproducibility and maintainability
 
