@@ -6,6 +6,14 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+### Changed
+
+- Refined commit message conventions to establish descriptive commit bodies as the default.
+- Established explicit relevance criteria and user approval requirements for CHANGELOG modifications.
+- Established documentation requirements for breaking changes and consistency between commit messages, change records and versioning conventions.
+- Standardized the presentation of commit proposals across working environments, including reference
+  examples.
+
 ## [0.1.0] - 2026-11-29
 
 ### Added

@@ -52,10 +52,39 @@ This document establishes general principles for the organization, documentation
 
 - Maintain a CHANGELOG file when the nature and evolution of the repository justify maintaining a human-readable record of significant changes.
 - Prefer the conventions established by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) unless more specific repository conventions have been established.
-- Document significant changes according to their relevance to users and maintainers rather than reproducing the Git commit history.
+- Document only significant changes relevant to users or maintainers rather than reproducing the Git commit history.
+- Do not assume that every commit warrants a CHANGELOG entry. Routine maintenance, minor corrections and internal implementation changes generally do not require individual entries unless they have significant implications for users or maintainers.
+- When preparing a commit, explicitly recommend whether the corresponding changes should be documented in the CHANGELOG and briefly justify the recommendation.
+- Obtain the user's approval before modifying the CHANGELOG.
 - Record significant changes that have not yet been released under an `Unreleased` section.
 - Organize changes using the applicable categories: `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` and `Security`.
+- Always document breaking changes in the CHANGELOG, regardless of whether the repository has reached a stable release.
+- Explicitly identify breaking changes within the applicable CHANGELOG category and describe their implications for users and maintainers, including any necessary migration procedures.
+- Maintain consistency between breaking change declarations in commit messages, CHANGELOG entries and the repository's versioning conventions.
 - Associate published changes with their corresponding versions and release dates.
+
+## Commit proposals
+
+When proposing a commit, use a consistent presentation that allows the user to review the proposed commit message and its implications for the repository's change records.
+
+Present each proposed commit using the following components, in the specified order:
+
+- **Proposed commit message:** Present the complete proposed commit message in a code block, including its body and footers when applicable.
+- **CHANGELOG recommendation:** Explicitly indicate whether the changes should be documented in the CHANGELOG, using one of the following classifications:
+  - **No entry:** The changes do not warrant documentation in the CHANGELOG.
+  - **Include under `<category>`:** The changes are significant and should be documented under the indicated CHANGELOG category.
+  - **Required under `<category>`:** The changes introduce a breaking change and must be documented under the indicated CHANGELOG category.
+- **Justification:** Briefly explain the CHANGELOG recommendation, considering the significance of the changes and their implications for users and maintainers.
+- **Proposed CHANGELOG entry:** When documentation is recommended or required, present the proposed entry in a Markdown code block, including its corresponding category heading.
+- **Approval status:** When a CHANGELOG modification is proposed, explicitly indicate that approval is required before modifying the file.
+
+Present each commit proposal as a visually distinct block when supported by the working environment. Otherwise, preserve the same headings, order and code blocks using standard Markdown.
+
+Omit the proposed CHANGELOG entry and approval status when no CHANGELOG modification is recommended.
+
+When proposing multiple commits, present each commit separately using the same structure.
+
+Do not interpret approval of a proposed commit message as approval of the corresponding CHANGELOG modification.
 
 ## Reproducibility and maintainability
 

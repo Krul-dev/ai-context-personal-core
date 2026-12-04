@@ -53,7 +53,7 @@ When maintaining or contributing to this repository:
 - Obtain the context owner's approval before incorporating new or modified personal context.
 - Incorporate approved changes into the appropriate documents rather than duplicating their contents in this file.
 - Maintain consistency between the context documents, repository documentation and change records.
-- Update `CHANGELOG.md` when introducing significant changes.
+- Follow the change record directives established in general/repository-management.md when evaluating and proposing modifications to CHANGELOG.md.
 
 ## Public visibility and privacy
 
