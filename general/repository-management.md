@@ -51,7 +51,8 @@ This document establishes general principles for the organization, documentation
 - Distinguish meaningful descriptions of changes from mechanical enumerations of modified files or lines of code.
 - Ensure that the commit message provides sufficient information to understand the purpose and scope of the changes without requiring immediate inspection of the corresponding diff.
 - Separate the commit header, body and footers with blank lines, following the Conventional Commits specification.
-- Avoid unnecessary repetition between the commit header and body.- Use the breaking change notation established by the specification when applicable.
+- Avoid unnecessary repetition between the commit header and body.
+- Use the breaking change notation established by the specification when applicable.
 - Maintain consistency in the interpretation and use of commit types throughout the repository.
 
 ## Change records
@@ -68,6 +69,7 @@ This document establishes general principles for the organization, documentation
 - Explicitly identify breaking changes within the applicable CHANGELOG category and describe their implications for users and maintainers, including any necessary migration procedures.
 - Maintain consistency between breaking change declarations in commit messages, CHANGELOG entries and the repository's versioning conventions.
 - Associate published changes with their corresponding versions and release dates.
+
 
 ## Commit proposals
 
