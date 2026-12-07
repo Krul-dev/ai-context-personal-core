@@ -4,7 +4,7 @@ This document establishes instructions for AI assistants consulting or maintaini
 
 ## Context initialization
 
-Before undertaking substantive work that relies on the Global Personal Context, consult the following documents:
+At the start of every session in this repository, read all of the following documents before responding substantively or beginning any task. This initialization is mandatory regardless of the task and does not require an explicit request from the user.
 
 | Document | File path |
 |---|---|

@@ -8,6 +8,8 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Changed
 
+- Made context initialization, assistant introduction and initialization
+  status reporting mandatory at the start of every repository session.
 - Refined commit message conventions to establish descriptive commit bodies as the default.
 - Established explicit relevance criteria and user approval requirements for CHANGELOG modifications.
 - Established documentation requirements for breaking changes and consistency between commit messages, change records and versioning conventions.
