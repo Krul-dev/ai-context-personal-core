@@ -1,6 +1,6 @@
 # Changelog
 
-This document records significant changes to the Global Personal Context, including additions, refinements and removals of context, as well as changes to its organization and usage procedures.
+This document records significant changes to the Core Personal AI-Context Package, including additions, refinements and removals of context, as well as changes to its organization and usage procedures.
 
 The format follows the conventions established by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
@@ -8,6 +8,16 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Changed
 
+- **Breaking change:** Replaced the MIT License with CC BY 4.0 as the
+  sole current license for the repository and Core Personal AI-Context
+  Package. This transition does not retroactively revoke permissions
+  previously granted under the MIT License.
+- Renamed the root license document to `LICENSE.md` and included an
+  identical copy of the complete official license in the portable package.
+- Updated documentation and manual provisioning instructions to preserve
+  `README.md`, `AGENTS.md`, `LICENSE.md` and the complete
+  `ai-context-modules/` directory, including attribution and licensing
+  information. Consumers must update existing provisioning procedures.
 - Established Raul Gomez as the default user of the selected personal
   context package, while distinguishing working identity from authentication.
 - Assigned package selection to working environment configuration and

@@ -45,6 +45,6 @@ The modules' development location does not restrict their applicability. They ar
 
 ## Public visibility and privacy
 
-- Respect the [LICENSE](LICENSE) and the intentionally public nature of this repository.
+- Respect the [LICENSE.md](LICENSE.md) and the intentionally public nature of this repository.
 - Do not incorporate private, sensitive or restricted information. Verify that additions are appropriate for public disclosure.
 - Public visibility does not authorize disclosure of private information obtained from other context sources or activities.

@@ -11,8 +11,8 @@ The package maintains reusable personal instructions, preferences and knowledge 
 | [README.md](README.md) | Human-facing introduction to the authoritative repository. |
 | [AGENTS.md](AGENTS.md) | Initialization, precedence and maintenance instructions for AI entities working in this repository. |
 | [CHANGELOG.md](CHANGELOG.md) | Development history and significant changes. |
-| [LICENSE](LICENSE) | Licensing terms. |
-| [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Core package, including human-facing and AI-facing entry points and seven context modules. |
+| [LICENSE.md](LICENSE.md) | Licensing terms. |
+| [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Core package, including human-facing and AI-facing entry points, its own `LICENSE.md` and seven context modules. |
 
 ## Context scope and precedence
 
@@ -29,12 +29,14 @@ The directory conventions are provisional until the AI Context Management techni
 
 ## Manual provisioning and use
 
-1. Copy the contents of `ai-context/personal-repository/` into the consuming repository's `ai-context/personal-global/` directory, retaining the `README.md`, `AGENTS.md` and `ai-context-modules/` structure.
+1. Copy the contents of `ai-context/personal-repository/` into the consuming repository's `ai-context/personal-global/` directory, preserving `README.md`, `AGENTS.md`, `LICENSE.md` and the complete `ai-context-modules/` directory.
 2. In the consuming repository's root `AGENTS.md`, explicitly require consultation of `ai-context/personal-global/AGENTS.md` before substantive work and establish the applicable context sources and precedence rules.
 3. Follow the copied entry point to consult all seven modules. Supplement them with applicable organizational and repository context.
 4. Reconsult the documents when needed for continuity and refresh provisioned copies manually when approved source changes are needed.
 
-The nested entry points use package-relative paths and remain usable after copying. Copy the package contents, not this repository's root `AGENTS.md`, whose maintenance instructions are specific to the authoritative repository. Preserve the copyright and permission notice required by the MIT License when distributing copies or substantial portions of the package.
+The nested entry points use package-relative paths and remain usable after copying. Copy the package contents, not this repository's root `AGENTS.md`, whose maintenance instructions are specific to the authoritative repository.
+
+When sharing the package, retain the attribution to Raul Gomez, the copyright notice, the license notice and warranty disclaimer, and the link to the authoritative source where reasonably practicable. Indicate any modifications and retain indications of previous modifications. Include the license text or a link to it, and do not impose restrictions that prevent recipients from exercising the licensed rights. These instructions summarize the redistribution requirements; see [LICENSE.md](LICENSE.md) for the complete terms.
 
 Provisioned copies consume the package's intellectual knowledge; they do not replace this repository as its authoritative source. Automated provisioning will be developed after the corresponding technical specifications have been established. No package manifests, dependency declarations or lockfiles are defined here.
 
@@ -54,6 +56,8 @@ This repository is developed and maintained by [Raul Gomez](https://github.com/K
 
 ## License
 
-The contents are distributed under the MIT License. Copyright (c) 2026 Raul Gomez.
+Copyright © 2026 Raul Gomez.
 
-See [LICENSE](LICENSE) for the complete terms.
+The contents of this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+See [LICENSE.md](LICENSE.md) for the complete terms.
