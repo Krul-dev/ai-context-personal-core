@@ -42,7 +42,7 @@ Provisioned copies consume the package's intellectual knowledge; they do not rep
 
 Maintain the core package in this repository and incorporate personal context changes only with the context owner's approval. Keep documentation, references and approved change records consistent. Follow the repository management module when proposing commits and CHANGELOG updates.
 
-The repository may also serve as a public reference for reusable context management practices. When adapting it for another person, distinguish those practices from Raul Gomez's personal information and preferences; do not automatically attribute them to another user.
+This repository contains Raul Gomez's actual personal context and serves as a public reference implementation of the AI Context Management Framework. It is not a generic personal context package for arbitrary users. Users developing their own Personal AI-Context Packages may study this implementation and adapt its contents to reflect their own knowledge, identity, preferences, principles and working practices. Portability across working environments does not imply applicability across context owners.
 
 ## Public visibility and privacy
 

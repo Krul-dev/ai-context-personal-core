@@ -30,7 +30,7 @@ Resolve every path above relative to the directory containing this `AGENTS.md`, 
 - The system distinguishes Personal-Global, Organization-Global, Organization-Repository and Personal-Repository Context in increasing order of precedence.
 - These modules are maintained under Personal-Repository Context in the authoritative repository and intended for consumption as Personal-Global Context elsewhere. Development location does not determine the knowledge's applicability.
 - Consult additional context required by the organization, repository or activity, as directed by the working repository's root entry point. Identify unavailable sources and conflicts whose resolution is not established.
-- Do not assume that the current user is Raul Gomez. Distinguish reusable practices from his personal information and preferences when adapting the package for another user.
+- The working environment configuration is responsible for selecting the appropriate Personal AI-Context Package. Once this package is explicitly selected, apply its personal context according to its declared scope, including the user identity established in the personal identity module.
 
 ## Context continuity and authority
 

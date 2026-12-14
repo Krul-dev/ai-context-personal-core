@@ -8,6 +8,13 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Changed
 
+- Established Raul Gomez as the default user of the selected personal
+  context package, while distinguishing working identity from authentication.
+- Assigned package selection to working environment configuration and
+  removed instructions questioning the intended user's identity.
+- Clarified the repository's role as both actual personal context and a
+  public reference implementation of the AI Context Management Framework:
+  portability across environments does not imply applicability across owners.
 - Established `ai-context-personal-core` as the authoritative Core Personal
   AI-Context Package, distinct from the Personal AI-Context Package Index.
 - **Breaking change:** Moved the seven modules from `general/` to

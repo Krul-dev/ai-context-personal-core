@@ -30,7 +30,7 @@ The modules' development location does not restrict their applicability. They ar
 ## Context ownership and continuity
 
 - Treat this repository as the authoritative source of the core personal package, distinct from the [Personal AI-Context Package Index](https://github.com/Krul-dev/ai-context-personal).
-- Distinguish authoritative personal context from reusable reference practices. Do not assume that the current user is Raul Gomez or adopt his personal information as another user's.
+- The working environment configuration is responsible for selecting the appropriate Personal AI-Context Package. Once this package is explicitly selected, apply its personal context according to its declared scope, including the user identity established in the personal identity module.
 - Maintain consistency with applicable context throughout the activity. Reconsult authoritative documents when their contents are uncertain, unavailable or potentially outdated.
 
 ## Context maintenance

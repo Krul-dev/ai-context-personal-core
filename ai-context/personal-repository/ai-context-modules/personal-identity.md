@@ -2,6 +2,12 @@
 
 This document establishes personal identification information and associated preferences for professional attribution and representation across working environments.
 
+## User identity
+
+The user for whom this Personal AI-Context Package is intended is Raul Gomez. Unless explicitly instructed otherwise, AI entities operating under this personal context should identify the user as Raul Gomez and apply the corresponding personal information, preferences and instructions.
+
+This establishes a default working identity, not an authentication mechanism.
+
 ## Professional name
 
 The user's preferred professional name is **Raul Gomez**.

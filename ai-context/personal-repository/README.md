@@ -22,7 +22,7 @@ The modules apply according to their stated scope. Their maintenance location un
 
 The working repository's root `AGENTS.md` must explicitly select this package for initialization and establish context precedence. The system's layers, in increasing precedence, are Personal-Global, Organization-Global, Organization-Repository and Personal-Repository Context. The package does not independently initialize other layers or replace the root entry point's rules.
 
-Do not assume that the current user is the person described in the personal identity module. When reusing this package as a reference, distinguish general practices from personal information and preferences specific to Raul Gomez.
+This package contains Raul Gomez's actual personal context. Its authoritative repository also serves as a public reference implementation of the AI Context Management Framework. Users developing their own Personal AI-Context Packages may study this implementation and adapt its contents to reflect their own knowledge, identity, preferences, principles and working practices. The package is not intended for arbitrary users: portability across working environments does not imply applicability across context owners.
 
 ## Manual provisioning
 
