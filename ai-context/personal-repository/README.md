@@ -1,0 +1,35 @@
+# Core personal context
+
+This directory contains Raul Gomez's Core Personal AI-Context Package: seven modules of reusable instructions, preferences and personal knowledge, together with human-facing and AI-facing entry points. Its authoritative source is [ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core); the separate [Personal AI-Context Package Index](https://github.com/Krul-dev/ai-context-personal) indexes personal packages.
+
+## Contents
+
+| Module | Purpose |
+|---|---|
+| [Communication](ai-context-modules/communication.md) | Language, clarity, terminology and presentation. |
+| [Collaboration](ai-context-modules/collaboration.md) | Roles, autonomy, decision-making and repository assistant identity. |
+| [Workflow](ai-context-modules/workflow.md) | Task organization, execution, validation and progress. |
+| [Information management](ai-context-modules/information-management.md) | Reliability, status, consistency and traceability of information. |
+| [Repository management](ai-context-modules/repository-management.md) | Documentation, version control, maintenance and change records. |
+| [Context management](ai-context-modules/context-management.md) | Initialization, applicability, continuity and context maintenance. |
+| [Personal identity](ai-context-modules/personal-identity.md) | Professional identification and attribution preferences. |
+
+[AGENTS.md](AGENTS.md) is the AI-facing entry point for consulting and applying all seven modules. All relative paths in these entry points are resolved from this directory.
+
+## Applicability and initialization
+
+The modules apply according to their stated scope. Their maintenance location under `ai-context/personal-repository/` in the authoritative repository does not determine their scope elsewhere: they are intended for consumption as Personal-Global Context.
+
+The working repository's root `AGENTS.md` must explicitly select this package for initialization and establish context precedence. The system's layers, in increasing precedence, are Personal-Global, Organization-Global, Organization-Repository and Personal-Repository Context. The package does not independently initialize other layers or replace the root entry point's rules.
+
+Do not assume that the current user is the person described in the personal identity module. When reusing this package as a reference, distinguish general practices from personal information and preferences specific to Raul Gomez.
+
+## Manual provisioning
+
+Copy the contents of this directory into the consuming repository's `ai-context/personal-global/` directory. Preserve `README.md`, `AGENTS.md` and the complete `ai-context-modules/` directory. Require consultation of `ai-context/personal-global/AGENTS.md` from the consuming repository's root `AGENTS.md`.
+
+The package-relative paths work in either location. Provisioning is currently manual, and directory conventions remain provisional pending formal technical specifications. Changes to a provisioned copy do not update the authoritative source; propose core personal context changes there for the owner's approval.
+
+## Authorship and license
+
+Developed and maintained by [Raul Gomez](https://github.com/Krul-dev/). Copyright (c) 2026 Raul Gomez. Distributed under the [MIT License in the authoritative repository](https://github.com/Krul-dev/ai-context-personal-core/blob/main/LICENSE). Preserve the copyright and permission notice when copying or distributing substantial portions of the package.

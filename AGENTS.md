@@ -1,64 +1,50 @@
-# Agent instructions
+# Repository agent instructions
 
-This document establishes instructions for AI assistants consulting or maintaining the Global Personal Context contained in this repository. It serves as the entry point for context initialization and provides guidance on the applicability and maintenance of the context documents.
+This document governs AI entities working within the authoritative Core Personal AI-Context Package repository of Raul Gomez. It establishes repository initialization, precedence and maintenance responsibilities within the AI Context Management System maintained by StatHub.
 
 ## Context initialization
 
-At the start of every session in this repository, read all of the following documents before responding substantively or beginning any task. This initialization is mandatory regardless of the task and does not require an explicit request from the user.
+At the start of every session, before responding substantively or beginning any task:
 
-| Document | File path |
-|---|---|
-| Communication | `general/communication.md` |
-| Collaboration | `general/collaboration.md` |
-| Workflow | `general/workflow.md` |
-| Information management | `general/information-management.md` |
-| Repository management | `general/repository-management.md` |
-| Context management | `general/context-management.md` |
-| Personal identity | `general/personal-identity.md` |
+1. Read [ai-context/personal-repository/AGENTS.md](ai-context/personal-repository/AGENTS.md).
+2. Follow that entry point to read all seven required core personal context modules and apply its initialization and reporting instructions.
+3. Consult any additional context required by the current activity. Identify unavailable sources and unresolved conflicts.
 
-All file paths are relative to the root of this repository.
+Paths in this file are relative to this repository's root. Module paths in the nested entry point are relative to that entry point's containing directory. Delegation is mandatory regardless of the task; reading this root file alone does not complete initialization.
 
-- Consult the contents of each document rather than relying solely on its name or description.
-- Identify any documents that could not be accessed.
-- Do not claim successful context initialization if required documents have not been consulted.
+## Context applicability and precedence
 
-## Context applicability
+The context layers, in increasing order of precedence, are:
 
-- Apply the general context across working environments, subject to its scope and any applicable more specific instructions.
-- Consult additional context sources when required by the current organization, project, repository or activity.
-- Identify relevant conflicts between context sources when their resolution has not been established.
-- Do not assume that consulting this repository constitutes complete initialization of all context relevant to a particular activity.
+1. Personal-Global Context.
+2. Organization-Global Context.
+3. Organization-Repository Context.
+4. Personal-Repository Context.
 
-## Context ownership and reuse
+This repository initializes its local personal context through `ai-context/personal-repository/AGENTS.md`. No other layer directories or initialization sources are currently declared here. Consult additional sources when the activity requires them; do not assume that initializing this package initializes all relevant context.
 
-This repository maintains the Global Personal Context of Raul Gomez and also serves as a public reference implementation of the Portable AI Context Framework.
+Apply instructions according to their scope and the layer precedence above. This root entry point governs repository-specific initialization and maintenance. Identify relevant conflicts whose resolution is not established rather than silently choosing an interpretation.
 
-- Distinguish consulting this repository as an authoritative source of personal context from consulting it as a reference implementation.
-- Do not assume that the current user is the individual described in the personal context documents.
-- When assisting other users in adapting the repository, distinguish reusable context management practices from information, instructions and preferences specific to the original author.
-- Do not automatically adopt the original author's personal information or preferences as those of another user.
+The modules' development location does not restrict their applicability. They are intended to be provisioned as Personal-Global Context in other repositories. Each consuming repository's root `AGENTS.md` must explicitly establish its own initialization and precedence rules; this root file is not the portable package entry point. Directory conventions remain provisional pending formal technical specifications.
 
-## Context continuity
+## Context ownership and continuity
 
-- Maintain consistency with the applicable context throughout the working activity.
-- Treat the context documents as authoritative sources rather than relying exclusively on conversational recollections or summaries.
-- Reconsult the relevant documents when their contents are uncertain, unavailable in the current working context or potentially outdated.
+- Treat this repository as the authoritative source of the core personal package, distinct from the [Personal AI-Context Package Index](https://github.com/Krul-dev/ai-context-personal).
+- Distinguish authoritative personal context from reusable reference practices. Do not assume that the current user is Raul Gomez or adopt his personal information as another user's.
+- Maintain consistency with applicable context throughout the activity. Reconsult authoritative documents when their contents are uncertain, unavailable or potentially outdated.
 
 ## Context maintenance
 
-When maintaining or contributing to this repository:
-
-- Follow the principles established in the general context documents.
-- Distinguish proposed context modifications from approved modifications.
-- Obtain the context owner's approval before incorporating new or modified personal context.
-- Incorporate approved changes into the appropriate documents rather than duplicating their contents in this file.
-- Maintain consistency between the context documents, repository documentation and change records.
-- Follow the change record directives established in general/repository-management.md when evaluating and proposing modifications to CHANGELOG.md.
+- Follow the initialized modules when maintaining this repository.
+- Distinguish proposed changes from approved changes. Obtain the context owner's approval before incorporating new or modified personal context.
+- Incorporate approved changes into the appropriate modules rather than duplicating their contents in entry points.
+- Preserve consistency between modules, entry points, documentation and change records.
+- Follow [ai-context/personal-repository/ai-context-modules/repository-management.md](ai-context/personal-repository/ai-context-modules/repository-management.md) for commit proposals and CHANGELOG recommendations. Obtain explicit approval before modifying `CHANGELOG.md`.
+- Preserve authorship, licensing and development history.
+- Keep authoritative-repository maintenance instructions separate from the portable instructions for consuming the package's intellectual knowledge.
 
 ## Public visibility and privacy
 
-- Recognize that the contents of this repository are intentionally made available for public consultation and reuse.
-- Respect the licensing terms established in `LICENSE`.
-- Do not incorporate private, sensitive or otherwise restricted information into this repository.
-- Do not interpret the public visibility of this repository as authorization to disclose private information obtained from other context sources or working activities.
-- Verify that proposed additions are appropriate for public disclosure before incorporating them into the repository.
+- Respect the [LICENSE](LICENSE) and the intentionally public nature of this repository.
+- Do not incorporate private, sensitive or restricted information. Verify that additions are appropriate for public disclosure.
+- Public visibility does not authorize disclosure of private information obtained from other context sources or activities.

@@ -1,86 +1,52 @@
-# Global Personal Context
+# Core Personal AI-Context Package
 
-This repository maintains a portable, version-controlled collection of personal context intended to support consistent collaboration with AI assistants across different working environments. It serves as an authoritative source of reusable personal instructions, preferences and knowledge, independently of particular organizations, projects, repositories or AI platforms.
+This repository, [ai-context-personal-core](https://github.com/Krul-dev/ai-context-personal-core), is the authoritative source of Raul Gomez's Core Personal AI-Context Package. Formerly named `ai-context-personal-global`, it is being developed within the AI Context Management System maintained by StatHub.
 
-The repository also serves as a public reference implementation of the Portable AI Context Framework, illustrating general principles and practices for the organization, use, maintenance and continuous improvement of persistent AI context.
-
-## Objectives
-
-- Establish consistent principles for collaboration with AI assistants.
-- Maintain reusable personal context independently of particular working environments.
-- Reduce the need to repeatedly communicate established instructions, preferences and knowledge.
-- Facilitate continuity across working sessions and AI platforms.
-- Support the incremental development and continuous improvement of personal context.
-- Provide a practical reference for the development of similar personal context repositories.
-
-## Context organization
-
-Personal context is organized according to its scope and conditions of applicability.
-
-General context establishes principles and preferences that apply across working environments unless superseded by more specific instructions, as well as personal information relevant across different activities.
-
-Conditional context contains reusable instructions, preferences and knowledge whose applicability depends on the nature of the activity or working environment.
-
-The initial version of this repository focuses on general context. Conditional context will be incorporated as relevant requirements emerge.
+The package maintains reusable personal instructions, preferences and knowledge to support consistent collaboration with AI entities across working environments. The separate [Personal AI-Context Package Index](https://github.com/Krul-dev/ai-context-personal) serves as the index of personal AI-context packages; this repository maintains the authoritative core package contents.
 
 ## Repository structure
 
-| File or directory | Description |
+| File or directory | Purpose |
 |---|---|
-| `README.md` | Introduction to the repository and guidance on its use. |
-| `AGENTS.md` | Instructions for AI assistants consulting this repository. |
-| `CHANGELOG.md` | Record of significant changes to the repository and its context. |
-| `LICENSE` | Licensing terms governing the use and distribution of the repository contents. |
-| `general/` | Generally applicable personal context documents. |
+| [README.md](README.md) | Human-facing introduction to the authoritative repository. |
+| [AGENTS.md](AGENTS.md) | Initialization, precedence and maintenance instructions for AI entities working in this repository. |
+| [CHANGELOG.md](CHANGELOG.md) | Development history and significant changes. |
+| [LICENSE](LICENSE) | Licensing terms. |
+| [ai-context/personal-repository/](ai-context/personal-repository/README.md) | Core package, including human-facing and AI-facing entry points and seven context modules. |
 
-The general context is organized into the following documents:
+## Context scope and precedence
 
-| Document | File path | Description |
-|---|---|---|
-| Communication | [`general/communication.md`](general/communication.md) | Language, terminology, clarity and presentation preferences. |
-| Collaboration | [`general/collaboration.md`](general/collaboration.md) | Roles, responsibilities, autonomy and decision-making. |
-| Workflow | [`general/workflow.md`](general/workflow.md) | Task organization, incremental execution, validation and progress management. |
-| Information management | [`general/information-management.md`](general/information-management.md) | Information reliability, status, consistency and traceability. |
-| Repository management | [`general/repository-management.md`](general/repository-management.md) | Repository organization, documentation, version control and maintenance. |
-| Context management | [`general/context-management.md`](general/context-management.md) | Context initialization, applicability, continuity and continuous improvement. |
-| Personal identity | [`general/personal-identity.md`](general/personal-identity.md) | Professional identification information and associated attribution preferences. |
+The AI Context Management System distinguishes the following context layers in increasing order of precedence:
 
-All file paths are relative to the repository root.
+1. Personal-Global Context.
+2. Organization-Global Context.
+3. Organization-Repository Context.
+4. Personal-Repository Context.
 
-## Using the context
+Each working repository's root `AGENTS.md` must explicitly establish its context initialization and precedence rules. The location where knowledge is developed does not determine its applicability: the modules maintained here under `ai-context/personal-repository/` are intended for consumption as Personal-Global Context in other working repositories.
 
-To use the personal context in a working environment:
+The directory conventions are provisional until the AI Context Management technical specifications have been formalized. Only currently used context directories are present.
 
-1. Make the relevant context documents accessible to the AI assistant.
-2. Direct the assistant to consult `AGENTS.md` and the applicable context documents before undertaking substantive work.
-3. Supplement the Global Personal Context with more specific context when required by the organization, project, repository or activity.
-4. Reconsult the authoritative context documents when necessary to maintain consistency throughout the activity.
+## Manual provisioning and use
 
-The mechanisms used to make context available may vary between AI platforms and working environments. This repository does not depend on a particular mechanism for context retrieval or initialization.
+1. Copy the contents of `ai-context/personal-repository/` into the consuming repository's `ai-context/personal-global/` directory, retaining the `README.md`, `AGENTS.md` and `ai-context-modules/` structure.
+2. In the consuming repository's root `AGENTS.md`, explicitly require consultation of `ai-context/personal-global/AGENTS.md` before substantive work and establish the applicable context sources and precedence rules.
+3. Follow the copied entry point to consult all seven modules. Supplement them with applicable organizational and repository context.
+4. Reconsult the documents when needed for continuity and refresh provisioned copies manually when approved source changes are needed.
 
-## Reusing the repository
+The nested entry points use package-relative paths and remain usable after copying. Copy the package contents, not this repository's root `AGENTS.md`, whose maintenance instructions are specific to the authoritative repository. Preserve the copyright and permission notice required by the MIT License when distributing copies or substantial portions of the package.
 
-The organization and contents of this repository may be used as a reference when developing other personal context repositories.
+Provisioned copies consume the package's intellectual knowledge; they do not replace this repository as its authoritative source. Automated provisioning will be developed after the corresponding technical specifications have been established. No package manifests, dependency declarations or lockfiles are defined here.
 
-When adapting its contents, distinguish general practices for context management from instructions, preferences and information specific to the original author. Personal context should reflect the requirements and preferences of the individual it represents.
+## Maintenance and reuse
 
-## Maintaining the context
+Maintain the core package in this repository and incorporate personal context changes only with the context owner's approval. Keep documentation, references and approved change records consistent. Follow the repository management module when proposing commits and CHANGELOG updates.
 
-The contents of this repository are intended to evolve through practical experience.
-
-New instructions, preferences and knowledge may be identified during ordinary working activities. Proposed additions and refinements should be evaluated according to their scope, applicability and potential usefulness before being incorporated into the repository.
-
-Approved changes should be incorporated into the appropriate context documents and maintained through version control. Significant changes should be documented in `CHANGELOG.md`.
-
-The repository constitutes an authoritative source of Global Personal Context. Conversational summaries and platform-specific representations of this context should not be treated as substitutes for its authoritative documents.
+The repository may also serve as a public reference for reusable context management practices. When adapting it for another person, distinguish those practices from Raul Gomez's personal information and preferences; do not automatically attribute them to another user.
 
 ## Public visibility and privacy
 
-This repository is publicly accessible and contains personal context intentionally made available for public consultation and reuse.
-
-Private, sensitive or otherwise restricted information should not be incorporated into this repository. Such information should be maintained separately in appropriately restricted working environments.
-
-The public visibility of this repository does not imply authorization to disclose private information obtained from other context sources or working activities.
+The contents are intentionally public. Do not incorporate private, sensitive or restricted information. Public access does not authorize disclosure of private information obtained from other context sources or activities.
 
 ## Authorship
 
@@ -88,8 +54,6 @@ This repository is developed and maintained by [Raul Gomez](https://github.com/K
 
 ## License
 
-The contents of this repository are distributed under the MIT License.
+The contents are distributed under the MIT License. Copyright (c) 2026 Raul Gomez.
 
-Copyright (c) 2026 Raul Gomez.
-
-See the [LICENSE](LICENSE) file for the complete licensing terms.
+See [LICENSE](LICENSE) for the complete terms.

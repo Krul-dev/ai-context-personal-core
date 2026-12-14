@@ -8,6 +8,17 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Changed
 
+- Established `ai-context-personal-core` as the authoritative Core Personal
+  AI-Context Package, distinct from the Personal AI-Context Package Index.
+- **Breaking change:** Moved the seven modules from `general/` to
+  `ai-context/personal-repository/ai-context-modules/` and delegated root
+  initialization to the nested `AGENTS.md`. Update existing module paths.
+  To consume the package as Personal-Global Context, copy the contents of
+  `ai-context/personal-repository/` into `ai-context/personal-global/` and
+  require its `AGENTS.md` from the consuming repository's root entry point,
+  which must explicitly establish initialization and precedence rules.
+- Added portable package entry points and documented manual provisioning
+  and provisional directory conventions.
 - Made context initialization, assistant introduction and initialization
   status reporting mandatory at the start of every repository session.
 - Refined commit message conventions to establish descriptive commit bodies as the default.
