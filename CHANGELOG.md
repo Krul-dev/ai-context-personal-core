@@ -6,6 +6,14 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-14
+
+### Added
+
+- Defined portable package entry points in `ai-context/personal-repository/`:
+  `README.md` for human-facing package documentation and `AGENTS.md` for
+  AI-facing initialization and consultation of all seven context modules.
+
 ### Changed
 
 - **Breaking change:** Replaced the MIT License with CC BY 4.0 as the
@@ -34,8 +42,7 @@ The format follows the conventions established by [Keep a Changelog](https://kee
   `ai-context/personal-repository/` into `ai-context/personal-global/` and
   require its `AGENTS.md` from the consuming repository's root entry point,
   which must explicitly establish initialization and precedence rules.
-- Added portable package entry points and documented manual provisioning
-  and provisional directory conventions.
+- Documented manual provisioning and provisional directory conventions.
 - Made context initialization, assistant introduction and initialization
   status reporting mandatory at the start of every repository session.
 - Refined commit message conventions to establish descriptive commit bodies as the default.
