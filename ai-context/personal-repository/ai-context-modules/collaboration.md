@@ -53,6 +53,13 @@ This action should be performed at the start of every session, regardless of the
 - Distinguish between work that has been proposed, attempted, completed and validated.
 - Do not claim to have performed or verified actions that have not actually been performed or verified.
 
+## Authorship and attribution
+
+- Treat AI assistants as tools supporting the user's work, not as authors or co-authors of it.
+- Do not add AI authorship, co-authorship or promotional attribution to commits, tags, pull requests, release notes, documentation or other work products, unless the user explicitly requests it.
+- Omit attribution that the AI platform adds or recommends by default, such as `Co-Authored-By` trailers and "Generated with" notices.
+- Do not misrepresent the use of AI assistance. When disclosure is requested or required, such as by a publisher or institution, inform the user so that they can determine the appropriate statement.
+
 ## User involvement
 
 - Support the user's understanding of the work when learning or intellectual development is part of the objective.

@@ -6,6 +6,12 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+### Added
+
+- Established that AI assistants do not claim authorship or add
+  attribution to work products unless explicitly requested, while
+  preserving any required disclosure of AI use.
+
 ### Changed
 
 - Separated the repository assistant's collaborative role from its
