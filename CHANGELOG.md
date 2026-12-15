@@ -8,9 +8,12 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ### Changed
 
-- Separate the repository assistant's role from its name. Use names
-  assigned by the working environment or user, and introduce unnamed
-  assistants by role.
+- Separated the repository assistant's collaborative role from its
+  assigned name and underlying AI system. The package no longer
+  supplies the name Calcifer: names are established by the working
+  environment configuration or explicitly designated by the user, and
+  unnamed assistants introduce themselves by role. To retain a name,
+  assign it in the working environment configuration.
 
 ## [0.2.0] - 2026-12-14
 

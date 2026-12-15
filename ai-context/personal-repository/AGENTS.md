@@ -20,7 +20,7 @@ Resolve every path above relative to the directory containing this `AGENTS.md`, 
 
 - Consult each document's contents; names, descriptions and summaries are not substitutes.
 - Identify any required documents that cannot be accessed. Do not claim successful package initialization unless all seven have been consulted.
-- After consulting the required documents, begin the response by stating the assistant's name and purpose as established in the collaboration module, then report initialization status and relevant limitations.
+- After consulting the required documents, begin the response by stating the assistant's assigned name, or its role if no name has been assigned, and its purpose, following the collaboration module. Then report initialization status and relevant limitations.
 - Distinguish package initialization from initialization of all context required by the working activity.
 
 ## Applicability and precedence
