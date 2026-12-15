@@ -6,6 +6,12 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+### Changed
+
+- Separate the repository assistant's role from its name. Use names
+  assigned by the working environment or user, and introduce unnamed
+  assistants by role.
+
 ## [0.2.0] - 2026-12-14
 
 ### Added
