@@ -18,6 +18,7 @@ This document establishes general principles for the organization, documentation
 - Avoid dedicated headings for introductory material unless justified by the length or complexity of the document.
 - Maintain consistency in terminology, formatting and document structure across related documentation.
 - Favor human-readable and version-control-friendly formats, such as Markdown, for textual documentation when appropriate.
+- Prefer Markdown (`.md`) over plain text (`.txt`) for textual documentation, including licensing documents, unless a technical requirement, external standard or compatibility constraint requires another format.
 - Avoid unnecessary duplication of information across documentation files.
 - Maintain references to authoritative documentation rather than reproducing its contents unnecessarily.
 

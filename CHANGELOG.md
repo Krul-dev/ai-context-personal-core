@@ -6,6 +6,13 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+### Added
+
+- Established a preference for Markdown over plain text
+  for textual documentation, including licensing documents,
+  unless technical requirements, external standards or
+  compatibility constraints require another format.
+
 ## [0.2.1] - 2026-12-15
 
 ### Added
