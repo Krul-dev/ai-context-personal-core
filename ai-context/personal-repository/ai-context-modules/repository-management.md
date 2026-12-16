@@ -13,14 +13,11 @@ This document establishes general principles for the organization, documentation
 
 ## Documentation conventions
 
-- Begin documentation files with a descriptive top-level heading, followed by an introductory paragraph establishing the purpose and scope of the document.
-- Organize the substantive contents using subsequent headings.
-- Avoid dedicated headings for introductory material unless justified by the length or complexity of the document.
-- Maintain consistency in terminology, formatting and document structure across related documentation.
-- Favor human-readable and version-control-friendly formats, such as Markdown, for textual documentation when appropriate.
-- Prefer Markdown (`.md`) over plain text (`.txt`) for textual documentation, including licensing documents, unless a technical requirement, external standard or compatibility constraint requires another format.
-- Avoid unnecessary duplication of information across documentation files.
-- Maintain references to authoritative documentation rather than reproducing its contents unnecessarily.
+- Prefer Markdown (`.md`) over plain text (`.txt`) for textual documentation, including licensing documents. When a technical requirement, external standard or compatibility constraint requires another format, favor human-readable and version-control-friendly alternatives.
+- Begin each document with a descriptive top-level heading, followed by an introductory paragraph establishing its purpose and scope. Do not give this introduction its own heading unless the length or complexity of the document justifies it.
+- Organize the remaining contents under subsequent headings.
+- Maintain consistent terminology, formatting and structure across related documents.
+- Reference authoritative documentation rather than duplicating its contents unnecessarily.
 
 ## Repository documentation
 
