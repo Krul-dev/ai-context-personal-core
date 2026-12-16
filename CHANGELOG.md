@@ -6,6 +6,8 @@ The format follows the conventions established by [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-16
+
 ### Added
 
 - Established a preference for Markdown over plain text
